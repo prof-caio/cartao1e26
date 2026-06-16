@@ -1,0 +1,27 @@
+h1, h2{
+    color:rgb(245, 57, 0);
+    background-color: aqua;
+}
+p{
+    color: aliceblue;
+    font-size: 20px;
+}
+img{
+    width: 400px;
+    margin-top: 20px;
+}
+body{
+    text-align: center;
+    background-color: crimson;
+    background-image: url("https://media.tenor.com/IkETK1qP31IAAAAM/receba-luva-de-pedreiro.gif");
+    background-size: 100%;
+}
+.cartao{
+    background-color: rgba(128, 255, 0, 0.089);
+    width: 500px;
+    margin: auto;
+    border-radius: 40px;
+    border-style: solid;
+    border-color: rgb(52, 1, 255);
+
+}
